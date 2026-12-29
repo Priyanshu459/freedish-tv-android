@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Public FTA streams and user-imported HTTP M3U playlists require cleartext HTTP.
+         All OkHttp, Media3, and Coil traffic traverses SsrfValidator + SsrfDns on-device,
+         blocking loopback, RFC1918, link-local, and reserved/metadata targets. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

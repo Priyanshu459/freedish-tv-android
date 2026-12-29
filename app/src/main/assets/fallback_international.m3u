@@ -1,0 +1,31 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="DWEnglish.de@HD" tvg-country="Germany" tvg-language="English" group-title="News;Documentary",DW English (1080p)
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 tvg-id="France24.fr@English" tvg-country="France" tvg-language="English" group-title="News",France 24 English (1080p)
+https://amg00106-france24-france24-samsunguk-qvpp8.amagi.tv/playlist/amg00106-france24-france24-samsunguk/playlist.m3u8
+#EXTINF:-1 tvg-id="AlJazeeraEnglish.qa@HD" tvg-country="Qatar" tvg-language="English" group-title="News",Al Jazeera English (1080p)
+https://live-hls-apps-aje-fa.getaj.net/AJE/index.m3u8
+#EXTINF:-1 tvg-id="NHKWorldJapan.jp@HD" tvg-country="Japan" tvg-language="English" group-title="News;Culture",NHK World-Japan (1080p)
+https://cdn.pishow.tv/ott/live/455/master.m3u8
+#EXTINF:-1 tvg-id="CNA.sg@HD" tvg-country="Singapore" tvg-language="English" group-title="News;Business",CNA (1080p)
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+#EXTINF:-1 tvg-id="EuronewsEnglish.fr@HD" tvg-country="France" tvg-language="English" group-title="News",Euronews English (1080p)
+https://dash4.antik.sk/live/test_euronews/playlist.m3u8
+#EXTINF:-1 tvg-id="TRTWorld.tr@HD" tvg-country="Turkey" tvg-language="English" group-title="News",TRT World (1080p)
+https://tv-trtworld.medya.trt.com.tr/master.m3u8
+#EXTINF:-1 tvg-id="SkyNews.au@HD" tvg-country="Australia" tvg-language="English" group-title="News",Sky News Australia (1080p)
+https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8
+#EXTINF:-1 tvg-id="ArirangTV.kr@HD" tvg-country="South Korea" tvg-language="English" group-title="Culture;News",Arirang TV (1080p)
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="BloombergTV.us@HD" tvg-country="United States" tvg-language="English" group-title="Business;News",Bloomberg TV (1080p)
+https://bloomberg.com/media-manifest/streams/us.m3u8
+#EXTINF:-1 tvg-id="ABCNewsAustralia.au@HD" tvg-country="Australia" tvg-language="English" group-title="News",ABC News Australia (1080p)
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:-1 tvg-id="CBSNews.us@HD" tvg-country="United States" tvg-language="English" group-title="News",CBS News (1080p)
+https://cbsn-us.cbsnstream.cbsnews.com/out/v1/55a8648e8f134e82a470f83d562deeca/master.m3u8
+#EXTINF:-1 tvg-id="CGTN.cn@HD" tvg-country="China" tvg-language="English" group-title="News;Documentary",CGTN English (1080p)
+https://amg00405-rakutentv-cgtn-rakuten-i9tar.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="CGTNDocumentary.cn@SD" tvg-country="China" tvg-language="English" group-title="Documentary",CGTN Documentary (1080p)
+https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+#EXTINF:-1 tvg-id="DisneyChannel.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/960px-2024_Disney_Channel_text_logo.svg.png" tvg-country="United States" tvg-language="English" group-title="Kids",Disney Channel (720p)
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
